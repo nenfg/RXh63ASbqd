@@ -1,4 +1,4 @@
-[INFO - Mon, 28 Dec 2026 02:21:48 +0300] Compiling files in D:\Cyberpunk 2077\r6\scripts:
+[INFO - Mon, 28 Dec 2026 02:46:16 +0300] Compiling files in D:\Cyberpunk 2077\r6\scripts:
 ApexGrapple\Aim.reds
 ApexGrapple\AimRule.reds
 ApexGrapple\AirFrame.reds
@@ -357,14 +357,9 @@ SlotsSlotsSlots\Core\UI.reds
 SlotsSlotsSlots\Cyberdecks\Compat_QuickhackHotkeys.reds
 SlotsSlotsSlots\Cyberdecks\DuplicateQuickhacks.reds
 SlotsSlotsSlots\Cyberdecks\QuickhackSlots.reds
+SmartContagionSpread\SmartContagionSpread.reds
 UniversalCyberdeckTargeting\UniversalCyberdeckTargeting.reds
 Zero_Trace_Netrunner_Standalone_0.1.0 (V2077)\ZeroTraceNetrunner.reds
-D:\Cyberpunk 2077\red4ext\plugins\CPModCore\CPBreach.reds
-D:\Cyberpunk 2077\red4ext\plugins\CPModCore\CPModLog.reds
-D:\Cyberpunk 2077\red4ext\plugins\CPModCore\CPRadio.reds
-D:\Cyberpunk 2077\red4ext\plugins\CPModCore\CPTagMarkers.reds
-D:\Cyberpunk 2077\red4ext\plugins\CPModCore\CPRadioStations.reds
-D:\Cyberpunk 2077\red4ext\plugins\CPModCore\CPRadioLive.reds
 D:\Cyberpunk 2077\red4ext\plugins\ArchiveXL\Scripts\ArchiveXL.DynamicAppearance.reds
 D:\Cyberpunk 2077\red4ext\plugins\ArchiveXL\Scripts\ArchiveXL.Global.reds
 D:\Cyberpunk 2077\red4ext\plugins\ArchiveXL\Scripts\ArchiveXL.reds
@@ -373,26 +368,23 @@ D:\Cyberpunk 2077\red4ext\plugins\Codeware\Scripts\Codeware.Localization.reds
 D:\Cyberpunk 2077\red4ext\plugins\Codeware\Scripts\Codeware.reds
 D:\Cyberpunk 2077\red4ext\plugins\Codeware\Scripts\Codeware.UI.reds
 D:\Cyberpunk 2077\red4ext\plugins\Codeware\Scripts\Codeware.UI.TextInput.reds
+D:\Cyberpunk 2077\red4ext\plugins\CPModCore\CPBreach.reds
+D:\Cyberpunk 2077\red4ext\plugins\CPModCore\CPModLog.reds
+D:\Cyberpunk 2077\red4ext\plugins\CPModCore\CPRadio.reds
+D:\Cyberpunk 2077\red4ext\plugins\CPModCore\CPTagMarkers.reds
+D:\Cyberpunk 2077\red4ext\plugins\CPModCore\CPRadioStations.reds
+D:\Cyberpunk 2077\red4ext\plugins\CPModCore\CPRadioLive.reds
+D:\Cyberpunk 2077\red4ext\plugins\TweakXL\Scripts\TweakXL.Global.reds
+D:\Cyberpunk 2077\red4ext\plugins\TweakXL\Scripts\TweakXL.reds
 D:\Cyberpunk 2077\red4ext\plugins\CyberwareOverride\CyberwareOverride_Native.reds
 D:\Cyberpunk 2077\red4ext\plugins\CyberwareOverride\CyberwareOverride_NativeModule.reds
 D:\Cyberpunk 2077\red4ext\plugins\debug_draw\packed.reds
 D:\Cyberpunk 2077\red4ext\plugins\mod_settings\packed.reds
 D:\Cyberpunk 2077\red4ext\plugins\mod_settings\module.reds
-D:\Cyberpunk 2077\red4ext\plugins\TweakXL\Scripts\TweakXL.Global.reds
-D:\Cyberpunk 2077\red4ext\plugins\TweakXL\Scripts\TweakXL.reds
-[WARN - Mon, 28 Dec 2026 02:21:48 +0300] At D:\Cyberpunk 2077\r6\scripts\CyberwareOverride\CyberwareOverride_Mech.reds:3267:27:
+[WARN - Mon, 28 Dec 2026 02:46:17 +0300] At D:\Cyberpunk 2077\r6\scripts\CyberwareOverride\CyberwareOverride_Mech.reds:3267:27:
       mech.OnShotAtWalker(ScriptExecutionContext.GetOwner(context) as GameObject, weapon);
                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 this cast is redundant, 'gamePuppet' is already a 'GameObject'
 
-[ERROR - Mon, 28 Dec 2026 02:21:48 +0300] [UNRESOLVED_MEMBER] At D:\Cyberpunk 2077\r6\scripts\GorillaArmsAlwaysCharged\GorillaArmsAlwaysCharged.reds:17:22:
-    let chargePool = gamedataStatPoolType.StrongArmsCharge;
-                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-member 'StrongArmsCharge' not found on 'gamedataStatPoolType'
-
-[ERROR - Mon, 28 Dec 2026 02:22:11 +0300] REDScript compilation has failed.
-This error has been caused by mods listed below:
-- GorillaArmsAlwaysCharged
-
-You should check if these mods are outdated and update them if possible. They may also be incompatible with the current version of the game, in which case you should remove them and try again.
-
+[INFO - Mon, 28 Dec 2026 02:46:17 +0300] Compilation complete
+[INFO - Mon, 28 Dec 2026 02:46:17 +0300] Output successfully saved to D:\Cyberpunk 2077\r6\cache\final.redscripts.modded
