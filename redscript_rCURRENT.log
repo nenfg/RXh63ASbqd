@@ -1,4 +1,4 @@
-[INFO - Sun, 27 Dec 2026 06:07:55 +0300] Compiling files in D:\Cyberpunk 2077\r6\scripts:
+[INFO - Sun, 27 Dec 2026 15:35:40 +0300] Compiling files in D:\Cyberpunk 2077\r6\scripts:
 ApexGrapple\Aim.reds
 ApexGrapple\AimRule.reds
 ApexGrapple\AirFrame.reds
@@ -211,7 +211,6 @@ BreachSolver\Session.reds
 BreachSolver\Settings.reds
 BreachSolver\Solver.reds
 buyable_attr_perks - Phantom Liberty.zip\buyable_attr_perks.reds
-Choombox\ABLoop.reds
 Choombox\Bridge.reds
 Choombox\Catalog.reds
 Choombox\Codec.reds
@@ -359,26 +358,31 @@ SlotsSlotsSlots\Cyberdecks\DuplicateQuickhacks.reds
 SlotsSlotsSlots\Cyberdecks\QuickhackSlots.reds
 UniversalCyberdeckTargeting\UniversalCyberdeckTargeting.reds
 Zero_Trace_Netrunner_Standalone_0.1.0 (V2077)\ZeroTraceNetrunner.reds
+D:\Cyberpunk 2077\red4ext\plugins\TweakXL\Scripts\TweakXL.Global.reds
+D:\Cyberpunk 2077\red4ext\plugins\TweakXL\Scripts\TweakXL.reds
 D:\Cyberpunk 2077\red4ext\plugins\ArchiveXL\Scripts\ArchiveXL.DynamicAppearance.reds
 D:\Cyberpunk 2077\red4ext\plugins\ArchiveXL\Scripts\ArchiveXL.Global.reds
 D:\Cyberpunk 2077\red4ext\plugins\ArchiveXL\Scripts\ArchiveXL.reds
+D:\Cyberpunk 2077\red4ext\plugins\Codeware\Scripts\Codeware.Global.reds
+D:\Cyberpunk 2077\red4ext\plugins\Codeware\Scripts\Codeware.Localization.reds
+D:\Cyberpunk 2077\red4ext\plugins\Codeware\Scripts\Codeware.reds
+D:\Cyberpunk 2077\red4ext\plugins\Codeware\Scripts\Codeware.UI.reds
+D:\Cyberpunk 2077\red4ext\plugins\Codeware\Scripts\Codeware.UI.TextInput.reds
 D:\Cyberpunk 2077\red4ext\plugins\CPModCore\CPBreach.reds
 D:\Cyberpunk 2077\red4ext\plugins\CPModCore\CPModLog.reds
 D:\Cyberpunk 2077\red4ext\plugins\CPModCore\CPRadio.reds
 D:\Cyberpunk 2077\red4ext\plugins\CPModCore\CPTagMarkers.reds
 D:\Cyberpunk 2077\red4ext\plugins\CPModCore\CPRadioStations.reds
 D:\Cyberpunk 2077\red4ext\plugins\CPModCore\CPRadioLive.reds
-D:\Cyberpunk 2077\red4ext\plugins\Codeware\Scripts\Codeware.Global.reds
-D:\Cyberpunk 2077\red4ext\plugins\Codeware\Scripts\Codeware.Localization.reds
-D:\Cyberpunk 2077\red4ext\plugins\Codeware\Scripts\Codeware.reds
-D:\Cyberpunk 2077\red4ext\plugins\Codeware\Scripts\Codeware.UI.reds
-D:\Cyberpunk 2077\red4ext\plugins\Codeware\Scripts\Codeware.UI.TextInput.reds
 D:\Cyberpunk 2077\red4ext\plugins\CyberwareOverride\CyberwareOverride_Native.reds
 D:\Cyberpunk 2077\red4ext\plugins\CyberwareOverride\CyberwareOverride_NativeModule.reds
 D:\Cyberpunk 2077\red4ext\plugins\debug_draw\packed.reds
 D:\Cyberpunk 2077\red4ext\plugins\mod_settings\packed.reds
 D:\Cyberpunk 2077\red4ext\plugins\mod_settings\module.reds
-D:\Cyberpunk 2077\red4ext\plugins\TweakXL\Scripts\TweakXL.Global.reds
-D:\Cyberpunk 2077\red4ext\plugins\TweakXL\Scripts\TweakXL.reds
-[ERROR - Sun, 27 Dec 2026 06:07:55 +0300] Unexpected error during compilation: constant pool error: definition not found: 210758
-[ERROR - Sun, 27 Dec 2026 06:08:01 +0300] There's been a constant pool error: definition not found: 210758
+[WARN - Sun, 27 Dec 2026 15:35:41 +0300] At D:\Cyberpunk 2077\r6\scripts\CyberwareOverride\CyberwareOverride_Mech.reds:3267:27:
+      mech.OnShotAtWalker(ScriptExecutionContext.GetOwner(context) as GameObject, weapon);
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+this cast is redundant, 'gamePuppet' is already a 'GameObject'
+
+[INFO - Sun, 27 Dec 2026 15:35:41 +0300] Compilation complete
+[INFO - Sun, 27 Dec 2026 15:35:41 +0300] Output successfully saved to D:\Cyberpunk 2077\r6\cache\final.redscripts.modded
